@@ -1,4 +1,5 @@
 Wool for All — descripción para la página de la Mod DB
+Página publicada: https://mods.vintagestory.at/woolforall
 (en inglés. Lo que va a la página es SOLO lo que está entre las dos líneas de corte.
 Es HTML: en el editor de la Mod DB hay que pegarlo en la vista de código fuente, el
 botón "<>" de la barra. Pegado en la vista normal se verían las etiquetas como texto.
@@ -15,28 +16,28 @@ Los datos para el resto del formulario están al final, después de la segunda l
 
 <h2>What it costs</h2>
 <p>The same idea as Tailoring for All: without a Tailor's training, a sewn garment takes one extra sewing kit. Recipes that use no kit cost 50% more instead, so they are pricier too.</p>
-<table>
+<table class="stdtable" style="border-collapse: collapse; margin: 0.6em 0 1em 0;">
 <thead>
-<tr><th>Recipes</th><th>What changes</th></tr>
+<tr><th style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Recipes</th><th style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">What changes</th></tr>
 </thead>
 <tbody>
-<tr><td>Sewn with a sewing kit (40)</td><td>Two sewing kits instead of one. Cloth, twine and everything else are unchanged.</td></tr>
-<tr><td>No sewing kit (14): sweaters, scarves, the warm woolen saddle blanket, the huntsmans tunic and hunter coat, the barber surgeon apron and hand wraps</td><td>50% more of each material, rounded up.</td></tr>
-<tr><td>The sewing kit made from wool twine (1)</td><td>8 wool twine instead of 4, like the flax one in Tailoring for All.</td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Sewn with a sewing kit (40)</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Two sewing kits instead of one. Cloth, twine and everything else are unchanged.</td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">No sewing kit (14)</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">50% more of each material, rounded up.</td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">The sewing kit made from wool twine (1)</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">8 wool twine instead of 4, like the flax one in Tailoring for All.</td></tr>
 </tbody>
 </table>
-<p>Tools (knitting needle, shears, knife) only lose durability, exactly as in the Tailor's recipes.</p>
-<table>
+<p>The 14 recipes without a sewing kit are the sweaters, the scarves, the warm woolen saddle blanket, the huntsmans tunic and hunter coat, and the barber surgeon apron and hand wraps. Tools (knitting needle, shears, knife) only lose durability, exactly as in the Tailor's recipes.</p>
+<table class="stdtable" style="border-collapse: collapse; margin: 0.6em 0 1em 0;">
 <thead>
-<tr><th>Item</th><th>Tailor (Wool &amp; More)</th><th>Any class (Wool for All)</th></tr>
+<tr><th style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Item</th><th style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Tailor (Wool &amp; More)</th><th style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Any class (Wool for All)</th></tr>
 </thead>
 <tbody>
-<tr><td>Pastoral shirt</td><td>4 plain wool cloth, 1 sewing kit</td><td>4 plain wool cloth, <strong>2 sewing kits</strong></td></tr>
-<tr><td>Minstrel coat</td><td>16 dark red wool cloth, 1 blue wool twine, 1 sewing kit</td><td>16 cloth, 1 twine, <strong>2 sewing kits</strong></td></tr>
-<tr><td>Hawk patterned shawl</td><td>3 wool twine (gray, black, white), 1 sewing kit</td><td>3 wool twine, <strong>2 sewing kits</strong></td></tr>
-<tr><td>Plain brown sweater</td><td>21 brown wool twine</td><td><strong>32</strong> brown wool twine</td></tr>
-<tr><td>Huntsmans tunic</td><td>2 brown wool cloth, 1 dark brown wool twine, 4 flax twine, 2 medium pelts</td><td><strong>3</strong> cloth, <strong>2</strong> wool twine, <strong>6</strong> flax twine, <strong>3</strong> pelts</td></tr>
-<tr><td>Sewing kit</td><td>4 wool twine, 1 stick</td><td><strong>8</strong> wool twine, 1 stick</td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Pastoral shirt</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">4 plain wool cloth, 1 sewing kit</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">4 plain wool cloth, <strong>2 sewing kits</strong></td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Minstrel coat</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">16 dark red wool cloth, 1 blue wool twine, 1 sewing kit</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">16 cloth, 1 twine, <strong>2 sewing kits</strong></td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Hawk patterned shawl</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">3 wool twine (gray, black, white), 1 sewing kit</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">3 wool twine, <strong>2 sewing kits</strong></td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Plain brown sweater</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">21 brown wool twine</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;"><strong>32</strong> brown wool twine</td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Huntsmans tunic</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">2 brown wool cloth, 1 dark brown wool twine, 4 flax twine, 2 medium pelts</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;"><strong>3</strong> cloth, <strong>2</strong> wool twine, <strong>6</strong> flax twine, <strong>3</strong> pelts</td></tr>
+<tr><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">Sewing kit</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;">4 wool twine, 1 stick</td><td style="border: 1px solid gray; padding: 4px 10px; vertical-align: top;"><strong>8</strong> wool twine, 1 stick</td></tr>
 </tbody>
 </table>
 <p>Each recipe keeps the Tailor's layout; what goes up is the amount each slot asks for, and the handbook shows it slot by slot. The <a href="https://github.com/ElSublimePeluca/WoolForAllVS/blob/main/generador/referencia.tsv">full list of the 55 recipes and their costs</a> is on GitHub.</p>
@@ -72,7 +73,7 @@ DATOS PARA EL RESTO DEL FORMULARIO (no van en la descripción)
   Summary            Every class can craft the Tailor-exclusive recipes of Wool & More, at a higher cost.
                      (84 caracteres; el límite es 100)
   URL alias          woolforall   (así la página queda en mods.vintagestory.at/woolforall,
-                     que es el enlace que ya usa el README; el 12-dic-2026 estaba libre)
+                     que es el enlace que usa el README)
   Tags               Crafting, Clothing, Classes
   Side               Both, cliente y servidor (igual que Wool & More y Tailoring for All)
   Source code URL    https://github.com/ElSublimePeluca/WoolForAllVS
@@ -82,16 +83,21 @@ DATOS PARA EL RESTO DEL FORMULARIO (no van en la descripción)
 
   Release 1.0.0
     Archivo          out/woolforall_1.0.0.zip
-    Versiones        1.22.0 a 1.22.7, las mismas que marca Wool & More 1.9.6 en su página.
-                     Las recetas dependen de los objetos de Wool, no del juego, así que
-                     conviene seguir lo que marque Wool.
+    Versiones        1.22.0 a 1.22.7 (8 versiones), las mismas que marca Wool & More 1.9.6
+                     en su página. Las recetas dependen de los objetos de Wool, no del
+                     juego, así que conviene seguir lo que marque Wool.
+                     Ojo con el selector: un clic en una etiqueta (1, .22, .0) marca o
+                     desmarca todo ese grupo, y un clic en el "1" marca las 250 versiones
+                     que conoce el sitio. El contador tiene que decir "8 Versions Selected".
     Changelog        changelog-1.0.0.txt
 
 PARA REVISAR ANTES DE PUBLICAR
 
-  1. Que las dos tablas se vean bien en la vista previa. El editor del sitio trae el botón
-     de tablas y su filtro de HTML las conserva (lo revisé en el código fuente del sitio,
-     github.com/anegostudios/vsmoddb), pero no lo vi funcionando con este texto.
+  1. Las tablas llevan class="stdtable" (el estilo de las tablas del propio sitio) y además
+     los bordes y el relleno escritos en cada celda. Hace falta: el sitio publica sin
+     bordes una tabla sin estilos, y las líneas punteadas que se ven en el editor son una
+     ayuda del editor que no se publica. Visto el 13-dic-2026 en una copia local de la
+     página publicada, a 1912, 760 y 400 px de ancho.
 
   2. "Requires Clothier trait" es el texto del manual en inglés (gridrecipe-requirestrait
      con traitname-clothier, juego 1.22.7). Si una versión nueva lo cambia, se actualiza acá.
