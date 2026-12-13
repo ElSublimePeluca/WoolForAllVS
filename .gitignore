@@ -1,0 +1,16 @@
+bin/
+obj/
+.idea/
+.vs/
+.claude/
+*.user
+*.suo
+.DS_Store
+
+# Documento interno de planificación: no forma parte del release
+PLAN.md
+
+# El zip del release se sube a GitHub Releases y a la Mod DB, no se versiona.
+# (out/Mods/woolforall/ sí: es el contenido del mod.)
+*.zip
+*.zip.tmp

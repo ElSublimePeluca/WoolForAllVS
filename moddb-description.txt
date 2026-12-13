@@ -1,0 +1,99 @@
+Wool for All — descripción para la página de la Mod DB
+(en inglés. Lo que va a la página es SOLO lo que está entre las dos líneas de corte.
+Es HTML: en el editor de la Mod DB hay que pegarlo en la vista de código fuente, el
+botón "<>" de la barra. Pegado en la vista normal se verían las etiquetas como texto.
+Los datos para el resto del formulario están al final, después de la segunda línea.)
+
+================================================================================
+<p><strong>Wool for All</strong> lets every class craft the Tailor-exclusive recipes of <a href="https://mods.vintagestory.at/wool">Wool &amp; More</a>, at a higher cost. It does for Wool &amp; More what <a href="https://mods.vintagestory.at/tailoringforallforked">Tailoring for All</a> does for the base game.</p>
+<p>It is meant for worlds that play with class-exclusive recipes on, have no Tailor around, and still want the wool clothes.</p>
+<ul>
+<li><strong>Nothing is patched.</strong> The mod only adds 55 recipes. Wool &amp; More's own recipes are untouched, so it is safe to add to an existing world and to remove later.</li>
+<li><strong>The Tailor keeps the advantage.</strong> The Tailor's recipes are still there and still cheaper. A Tailor who leaves more materials in the grid than their recipe asks for (a whole stack of sewing kits, say) is still charged the Tailor's price.</li>
+<li><strong>The handbook shows both.</strong> Each item flips between the Tailor's recipe, marked "Requires Clothier trait", and the new one.</li>
+</ul>
+
+<h2>What it costs</h2>
+<p>The same idea as Tailoring for All: without a Tailor's training, a sewn garment takes one extra sewing kit. Recipes that use no kit cost 50% more instead, so they are pricier too.</p>
+<table>
+<thead>
+<tr><th>Recipes</th><th>What changes</th></tr>
+</thead>
+<tbody>
+<tr><td>Sewn with a sewing kit (40)</td><td>Two sewing kits instead of one. Cloth, twine and everything else are unchanged.</td></tr>
+<tr><td>No sewing kit (14): sweaters, scarves, the warm woolen saddle blanket, the huntsmans tunic and hunter coat, the barber surgeon apron and hand wraps</td><td>50% more of each material, rounded up.</td></tr>
+<tr><td>The sewing kit made from wool twine (1)</td><td>8 wool twine instead of 4, like the flax one in Tailoring for All.</td></tr>
+</tbody>
+</table>
+<p>Tools (knitting needle, shears, knife) only lose durability, exactly as in the Tailor's recipes.</p>
+<table>
+<thead>
+<tr><th>Item</th><th>Tailor (Wool &amp; More)</th><th>Any class (Wool for All)</th></tr>
+</thead>
+<tbody>
+<tr><td>Pastoral shirt</td><td>4 plain wool cloth, 1 sewing kit</td><td>4 plain wool cloth, <strong>2 sewing kits</strong></td></tr>
+<tr><td>Minstrel coat</td><td>16 dark red wool cloth, 1 blue wool twine, 1 sewing kit</td><td>16 cloth, 1 twine, <strong>2 sewing kits</strong></td></tr>
+<tr><td>Hawk patterned shawl</td><td>3 wool twine (gray, black, white), 1 sewing kit</td><td>3 wool twine, <strong>2 sewing kits</strong></td></tr>
+<tr><td>Plain brown sweater</td><td>21 brown wool twine</td><td><strong>32</strong> brown wool twine</td></tr>
+<tr><td>Huntsmans tunic</td><td>2 brown wool cloth, 1 dark brown wool twine, 4 flax twine, 2 medium pelts</td><td><strong>3</strong> cloth, <strong>2</strong> wool twine, <strong>6</strong> flax twine, <strong>3</strong> pelts</td></tr>
+<tr><td>Sewing kit</td><td>4 wool twine, 1 stick</td><td><strong>8</strong> wool twine, 1 stick</td></tr>
+</tbody>
+</table>
+<p>Each recipe keeps the Tailor's layout; what goes up is the amount each slot asks for, and the handbook shows it slot by slot. The <a href="https://github.com/ElSublimePeluca/WoolForAllVS/blob/main/generador/referencia.tsv">full list of the 55 recipes and their costs</a> is on GitHub.</p>
+
+<h2>What is not copied</h2>
+<ul>
+<li><strong>The knitted leggings and the windmill sails.</strong> Wool &amp; More already has a recipe for every class for those, and it is cheaper than a copy would be.</li>
+<li><strong>The wool cloth shortcut</strong> (4 twine and a stick). Any class can already make the same cloth for the same cost in two steps: 4 twine into a wool block, then the block and a stick into cloth.</li>
+<li><strong>Recipes exclusive to other classes:</strong> the miner set, the hunter's versions of the tunic and coat, and the malefactor sash.</li>
+<li>Wool &amp; More's compatibility recipes for Tailor's Delight.</li>
+</ul>
+
+<h2>Requirements</h2>
+<ul>
+<li>Vintage Story 1.22.0 or newer.</li>
+<li><a href="https://mods.vintagestory.at/wool">Wool &amp; More</a> 1.9.6 or newer.</li>
+</ul>
+<p>Server and clients both need it, like any content mod. If your world has <em>Class exclusive recipes</em> turned off you do not need this mod: the game already drops the class requirement from every recipe.</p>
+<p>It pairs well with Tailoring for All, which covers the linen clothes of the base game. Neither mod needs the other.</p>
+
+<h2>Source, licence and credits</h2>
+<p>GPL-3.0. The recipes are modified copies of the ones in Wool &amp; More by Tels &amp; Phiwa, which is licensed under the GPL v3. They are not written by hand: a small generator reads Wool &amp; More's recipes and writes the copies, so the mod can follow Wool &amp; More's updates. Its source is on <a href="https://github.com/ElSublimePeluca/WoolForAllVS">GitHub</a>, which is also where to report problems.</p>
+<p>The idea comes from <a href="https://mods.vintagestory.at/tailoringforall">Tailoring for All</a> by BluntTongs and its <a href="https://mods.vintagestory.at/tailoringforallforked">fork</a> by Rhell_PFG.</p>
+================================================================================
+DATOS PARA EL RESTO DEL FORMULARIO (no van en la descripción)
+
+  Status             Draft mientras se prueba; Published cuando quede lista (solo las
+                     publicadas son visibles)
+  Category           Game Mod (es la única categoría que aparece en el buscador de mods
+                     del juego)
+  Name               Wool for All
+  Summary            Every class can craft the Tailor-exclusive recipes of Wool & More, at a higher cost.
+                     (84 caracteres; el límite es 100)
+  URL alias          woolforall   (así la página queda en mods.vintagestory.at/woolforall,
+                     que es el enlace que ya usa el README; el 12-dic-2026 estaba libre)
+  Tags               Crafting, Clothing, Classes
+  Side               Both, cliente y servidor (igual que Wool & More y Tailoring for All)
+  Source code URL    https://github.com/ElSublimePeluca/WoolForAllVS
+  Issue tracker URL  https://github.com/ElSublimePeluca/WoolForAllVS/issues
+  ModDB Logo image   ninguno, a propósito: queda la imagen genérica del sitio. El zip
+                     tampoco trae modicon.png, así que el juego muestra su ícono genérico.
+
+  Release 1.0.0
+    Archivo          out/woolforall_1.0.0.zip
+    Versiones        1.22.0 a 1.22.7, las mismas que marca Wool & More 1.9.6 en su página.
+                     Las recetas dependen de los objetos de Wool, no del juego, así que
+                     conviene seguir lo que marque Wool.
+    Changelog        changelog-1.0.0.txt
+
+PARA REVISAR ANTES DE PUBLICAR
+
+  1. Que las dos tablas se vean bien en la vista previa. El editor del sitio trae el botón
+     de tablas y su filtro de HTML las conserva (lo revisé en el código fuente del sitio,
+     github.com/anegostudios/vsmoddb), pero no lo vi funcionando con este texto.
+
+  2. "Requires Clothier trait" es el texto del manual en inglés (gridrecipe-requirestrait
+     con traitname-clothier, juego 1.22.7). Si una versión nueva lo cambia, se actualiza acá.
+
+  3. El enlace a referencia.tsv apunta a la rama main del repo de GitHub: funciona recién
+     cuando el repo esté publicado con ese nombre.

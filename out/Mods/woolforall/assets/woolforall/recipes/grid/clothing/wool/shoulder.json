@@ -1,0 +1,98 @@
+[
+	{
+		"ingredientPattern": "WT,TS",
+		"ingredients": {
+			"W": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-gray" }
+		},
+		"recipeGroup": 2,
+		"width": 2,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-shoulder-embroidered-collar" }
+	},
+	{
+		"ingredientPattern": "WWW,TNA",
+		"ingredients": {
+			"W": { "type": "item", "code": "wool:twine-wool-darkgreen", "quantity": 6 },
+			"T": { "type": "item", "code": "wool:twine-wool-green" },
+			"A": { "type": "item", "code": "wool:twine-wool-green", "quantity": 2 },
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true }
+		},
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-shoulder-woolen-scarf" }
+	},
+	{
+		"name": "minstrel coat",
+		"ingredientPattern": "RRR,ST_,_R_",
+		"ingredients": {
+			"R": { "type": "item", "code": "wool:cloth-wool-darkred", "quantity": 4 },
+			"T": { "type": "item", "code": "wool:twine-wool-blue" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-shoulder-minstrel-coat" }
+	},
+	{
+		"name": "moth patterned shawl",
+		"ingredientPattern": "BKW,_SN",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true },
+			"B": { "type": "item", "code": "wool:twine-wool-brown", "quantity": 3 },
+			"K": { "type": "item", "code": "wool:twine-wool-black", "quantity": 3 },
+			"W": { "type": "item", "code": "wool:twine-wool-white", "quantity": 3 },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 2,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-shoulder-shawlmoth" }
+	},
+	{
+		"name": "hawk patterned shawl",
+		"ingredientPattern": "GKW,_SN",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true },
+			"G": { "type": "item", "code": "wool:twine-wool-gray" },
+			"K": { "type": "item", "code": "wool:twine-wool-black" },
+			"W": { "type": "item", "code": "wool:twine-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 2,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-shoulder-shawlhawk" }
+	},
+	{
+		"name": "coloredapron",
+		"ingredientPattern": "TST,_C_,_C_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-*", "name": "color", "allowedVariants": [ "red", "blue", "gray", "pink", "brown", "white", "green", "black", "yellow", "purple", "orange", "plain" ] },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "game:flaxtwine" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-shoulder-apron{color}" }
+	},
+	{
+		"name": "embroideredtartareanscarf",
+		"ingredientPattern": "B_R,YNA,D_C",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true },
+			"B": { "type": "item", "code": "wool:twine-wool-blue", "quantity": 4 },
+			"A": { "type": "item", "code": "wool:twine-wool-blue", "quantity": 5 },
+			"Y": { "type": "item", "code": "wool:twine-wool-yellow", "quantity": 4 },
+			"C": { "type": "item", "code": "wool:twine-wool-yellow", "quantity": 5 },
+			"R": { "type": "item", "code": "wool:twine-wool-red", "quantity": 4 },
+			"D": { "type": "item", "code": "wool:twine-wool-red", "quantity": 5 }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-shoulder-embroidered-tartarean-scarf" }
+	}
+]

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+  "type": "content",
+  "modid": "woolforall",
+  "name": "Wool for All",
+  "description": "Pricier versions of Wool & More's Tailor-exclusive recipes for every class. Does not patch existing recipes.",
+  "authors": [
+    "ElSublimePeluca"
+  ],
+  "version": "1.0.0",
+  "website": "https://github.com/ElSublimePeluca/WoolForAllVS",
+  "dependencies": {
+    "game": "1.22.0",
+    "wool": "1.9.6"
+  }
+}

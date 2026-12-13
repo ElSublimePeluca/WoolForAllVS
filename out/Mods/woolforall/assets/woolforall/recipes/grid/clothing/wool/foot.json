@@ -1,0 +1,45 @@
+[
+	{
+		"ingredientPattern": "CSC,BTB,GTG",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-plain", "quantity": 2 },
+			"B": { "type": "item", "code": "game:cloth-black", "quantity": 2 },
+			"G": { "type": "item", "code": "game:cloth-gray", "quantity": 2 },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "game:flaxtwine", "quantity": 2 }
+		},
+		"recipeGroup": 2,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-foot-wool-lined-knee-high-boots" }
+	},
+	{
+		"ingredientPattern": "CSC,BTB,GTG",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-plain", "quantity": 2 },
+			"B": { "type": "item", "code": "game:cloth-black", "quantity": 2 },
+			"G": { "type": "item", "code": "game:cloth-gray", "quantity": 2 },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-plain", "quantity": 2 }
+		},
+		"recipeGroup": 2,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-foot-wool-lined-knee-high-boots" }
+	},
+	{
+		"name": "nomad boots",
+		"ingredientPattern": "GNG,KSK,D_D",
+		"ingredients": {
+			"G": { "type": "item", "code": "wool:twine-wool-gray" },
+			"N": { "type": "item", "code": "wool:twine-wool-gray" },
+			"K": { "type": "item", "code": "wool:cloth-wool-black", "quantity": 2 },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"D": { "type": "item", "code": "wool:cloth-wool-darkgreen" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-foot-nomad-boots" }
+	}
+]

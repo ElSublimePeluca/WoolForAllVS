@@ -1,0 +1,97 @@
+[
+	{
+		"ingredientPattern": "MNM,AAA,GBB",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true, "toolDurabilityCost": 2 },
+			"M": { "type": "item", "code": "wool:fibers-angora-white", "quantity": 13 },
+			"A": { "type": "item", "code": "wool:fibers-angora-white", "quantity": 14 },
+			"G": { "type": "item", "code": "wool:fibers-angora-white", "quantity": 10 },
+			"B": { "type": "item", "code": "wool:fibers-angora-white", "quantity": 11 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "wool:clothes-upperbodyover-sweater-mohair-plain-white" }
+	},
+	{
+		"ingredientPattern": "MNM,APA,GBG",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true, "toolDurabilityCost": 2 },
+			"M": { "type": "item", "code": "wool:twine-wool-plain", "quantity": 4 },
+			"A": { "type": "item", "code": "wool:twine-wool-plain", "quantity": 5 },
+			"G": { "type": "item", "code": "wool:twine-wool-gray", "quantity": 3 },
+			"P": { "type": "item", "code": "wool:twine-wool-pink", "quantity": 3 },
+			"B": { "type": "item", "code": "wool:twine-wool-blue", "quantity": 2 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "wool:clothes-upperbodyover-sweater-wool-plain-pinkgray" }
+	},
+	{
+		"ingredientPattern": "NBQ,CPA,ACD",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true, "toolDurabilityCost": 2 },
+			"B": { "type": "item", "code": "wool:fibers-generic-redbrown", "quantity": 10 },
+			"A": { "type": "item", "code": "wool:fibers-generic-redbrown", "quantity": 11 },
+			"Q": { "type": "item", "code": "wool:fibers-muskox-brown", "quantity": 13 },
+			"C": { "type": "item", "code": "wool:fibers-muskox-brown", "quantity": 14 },
+			"P": { "type": "item", "code": "wool:fibers-generic-brown", "quantity": 13 },
+			"D": { "type": "item", "code": "wool:fibers-generic-brown", "quantity": 14 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "wool:clothes-upperbodyover-sweater-wool-fishbone-brown" }
+	},
+	{
+		"ingredientPattern": "BNB,AAA,LLL",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true, "toolDurabilityCost": 2 },
+			"B": { "type": "item", "code": "wool:twine-wool-brown", "quantity": 4 },
+			"A": { "type": "item", "code": "wool:twine-wool-brown", "quantity": 5 },
+			"L": { "type": "item", "code": "wool:twine-wool-brown", "quantity": 3 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "wool:clothes-upperbodyover-sweater-wool-plain-brown" }
+	},
+	{
+		"ingredientPattern": "MNM,AAA,LBB",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true, "toolDurabilityCost": 2 },
+			"M": { "type": "item", "code": "wool:fibers-muskox-brown", "quantity": 13 },
+			"A": { "type": "item", "code": "wool:fibers-muskox-brown", "quantity": 14 },
+			"L": { "type": "item", "code": "wool:fibers-muskox-brown", "quantity": 10 },
+			"B": { "type": "item", "code": "wool:fibers-muskox-brown", "quantity": 11 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "wool:clothes-upperbodyover-sweater-qivuit-plain-brown" }
+	},
+	{
+		"ingredientPattern": "BNB,ARA,WAC",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true, "toolDurabilityCost": 2 },
+			"B": { "type": "item", "code": "wool:twine-wool-blue", "quantity": 4 },
+			"A": { "type": "item", "code": "wool:twine-wool-blue", "quantity": 5 },
+			"R": { "type": "item", "code": "wool:twine-wool-red", "quantity": 3 },
+			"W": { "type": "item", "code": "wool:fibers-angora-white", "quantity": 10 },
+			"C": { "type": "item", "code": "wool:fibers-angora-white", "quantity": 11 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "wool:clothes-upperbodyover-sweater-wool-plain-bluered" }
+	},
+	{
+		"ingredientPattern": "BNB,ARA,WAC",
+		"ingredients": {
+			"N": { "type": "item", "code": "wool:kneedle-*", "isTool": true, "toolDurabilityCost": 2 },
+			"B": { "type": "item", "code": "wool:twine-wool-blue", "quantity": 4 },
+			"A": { "type": "item", "code": "wool:twine-wool-blue", "quantity": 5 },
+			"R": { "type": "item", "code": "wool:twine-wool-red", "quantity": 3 },
+			"W": { "type": "item", "code": "wool:fibers-generic-white", "quantity": 10 },
+			"C": { "type": "item", "code": "wool:fibers-generic-white", "quantity": 11 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "wool:clothes-upperbodyover-sweater-wool-plain-bluered" }
+	}
+]

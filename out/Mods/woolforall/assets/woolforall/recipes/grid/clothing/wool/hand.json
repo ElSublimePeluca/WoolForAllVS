@@ -1,0 +1,15 @@
+[
+	{
+		"ingredientPattern": "GSA,T_T",
+		"ingredients": {
+			"G": { "type": "item", "code": "wool:cloth-wool-gray" },
+			"A": { "type": "item", "code": "wool:cloth-wool-gray", "quantity": 2 },
+			"S": { "type": "item", "code": "game:shears-*", "isTool": true },
+			"T": { "type": "item", "code": "wool:twine-wool-plain", "quantity": 3 }
+		},
+		"recipeGroup": 5,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-hand-surgeon" }
+	}
+]

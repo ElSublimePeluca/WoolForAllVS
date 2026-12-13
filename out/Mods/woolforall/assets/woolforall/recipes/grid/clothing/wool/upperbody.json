@@ -1,0 +1,196 @@
+[
+	{
+		"ingredientPattern": "CCC,SCR",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-brown" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"R": { "type": "item", "code": "wool:twine-wool-red", "quantity": 2 }
+		},
+		"recipeGroup": 4,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-woolen-shirt" }
+	},
+	{
+		"ingredientPattern": "BSB,CBC",
+		"ingredients": {
+			"B": { "type": "item", "code": "wool:cloth-wool-blue" },
+			"C": { "type": "item", "code": "wool:cloth-wool-plain" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 2,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-minstrel-shirt" }
+	},
+	{
+		"ingredientPattern": "BOB,DSD,NGN",
+		"ingredients": {
+			"O": { "type": "item", "code": "wool:twine-wool-plain" },
+			"B": { "type": "item", "code": "wool:cloth-wool-black" },
+			"D": { "type": "item", "code": "wool:cloth-wool-darkgreen" },
+			"G": { "type": "item", "code": "wool:cloth-wool-gray" },
+			"N": { "type": "item", "code": "wool:twine-wool-green", "quantity": 2 },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbody-merchant-shirt" }
+	},
+	{
+		"name": "chateau blouse",
+		"ingredientPattern": "CCC,OCS",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"O": { "type": "item", "code": "wool:twine-wool-white", "quantity": 2 }
+		},
+		"recipeGroup": 2,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chateau-blouse" }
+	},
+	{
+		"ingredientPattern": "CCC,SC_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-plain" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-pastoral-shirt" }
+	},
+	{
+		"ingredientPattern": "CS,C_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 3,
+		"width": 2,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemisesleeveless" }
+	},
+	{
+		"ingredientPattern": "TCT,_CS",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "game:flaxtwine" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemiseshort" }
+	},
+	{
+		"ingredientPattern": "TCT,_CS",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-*", "name": "twine", "allowedVariants": [ "white", "plain" ] }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemiseshort" }
+	},
+	{
+		"ingredientPattern": "_CS,TCT",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "game:flaxtwine" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemiseshouldershort" }
+	},
+	{
+		"ingredientPattern": "_CS,TCT",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-*", "name": "twine", "allowedVariants": [ "white", "plain" ] }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemiseshouldershort" }
+	},
+	{
+		"ingredientPattern": "TCT,TCT,_S_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "game:flaxtwine" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemiselong" }
+	},
+	{
+		"ingredientPattern": "TCT,TCT,_S_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-*", "name": "twine", "allowedVariants": [ "white", "plain" ] }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemiselong" }
+	},
+	{
+		"ingredientPattern": "TST,TCT,_C_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "game:flaxtwine" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemisescoop" }
+	},
+	{
+		"ingredientPattern": "TST,TCT,_C_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-*", "name": "twine", "allowedVariants": [ "white", "plain" ] }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemisescoop" }
+	},
+	{
+		"ingredientPattern": "_C_,TCT,_S_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "game:flaxtwine" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemiseshoulderlong" }
+	},
+	{
+		"ingredientPattern": "_C_,TCT,_S_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-white" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-*", "name": "twine", "allowedVariants": [ "white", "plain" ] }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbody-chemiseshoulderlong" }
+	}
+]

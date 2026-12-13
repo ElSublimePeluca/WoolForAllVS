@@ -1,0 +1,15 @@
+[
+	{
+		"ingredientPattern": "BGB,TST",
+		"ingredients": {
+			"B": { "type": "item", "code": "wool:cloth-wool-black", "name": "cloth" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"G": { "type": "item", "code": "wool:twine-wool-green", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-gray", "quantity": 2 }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-head-merchant-hat" }
+	}
+]

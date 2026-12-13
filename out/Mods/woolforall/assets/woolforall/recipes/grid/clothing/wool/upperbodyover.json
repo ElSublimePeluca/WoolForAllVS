@@ -1,0 +1,115 @@
+[
+	{
+		"ingredientPattern": "CFA,FLF,WBD",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-plain" },
+			"A": { "type": "item", "code": "wool:cloth-wool-plain", "quantity": 2 },
+			"L": { "type": "item", "code": "game:hide-pelt-medium" },
+			"B": { "type": "item", "code": "game:hide-pelt-medium", "quantity": 2 },
+			"F": { "type": "item", "code": "game:flaxtwine", "quantity": 3 },
+			"W": { "type": "item", "code": "game:fat" },
+			"D": { "type": "item", "code": "game:fat", "quantity": 2 }
+		},
+		"recipeGroup": 5,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbodyover-surgeon" }
+	},
+	{
+		"ingredientPattern": "CCC,CBC,_S_",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-gray" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"B": { "type": "item", "code": "wool:twine-wool-black", "quantity": 2 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbodyover-miner" }
+	},
+	{
+		"ingredientPattern": "CCC,C_C,GSB",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-brown" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"B": { "type": "item", "code": "wool:twine-wool-black", "quantity": 2 },
+			"G": { "type": "item", "code": "wool:twine-wool-gray", "quantity": 2 }
+		},
+		"recipeGroup": 5,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbodyover-marketeer" }
+	},
+	{
+		"ingredientPattern": "CKC,CSC,BGB",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-gray" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"K": { "type": "item", "code": "game:knife-generic-*", "isTool": true },
+			"B": { "type": "item", "code": "wool:cloth-wool-black" },
+			"G": { "type": "item", "code": "wool:twine-wool-gray", "quantity": 3 }
+		},
+		"recipeGroup": 5,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbodyover-great-steppe-mantle" }
+	},
+	{
+		"ingredientPattern": "GSG,BTB,YNY",
+		"ingredients": {
+			"G": { "type": "item", "code": "wool:cloth-wool-green" },
+			"B": { "type": "item", "code": "wool:cloth-wool-blue" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-darkgreen" },
+			"Y": { "type": "item", "code": "wool:twine-wool-yellow" },
+			"N": { "type": "item", "code": "wool:twine-wool-yellow", "quantity": 4 }
+		},
+		"recipeGroup": 2,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbodyover-spice-merchants-coat" }
+	},
+	{
+		"ingredientPattern": "BAD,FPF,_C_",
+		"ingredients": {
+			"P": { "type": "item", "code": "game:hide-pelt-medium" },
+			"C": { "type": "item", "code": "game:hide-pelt-medium", "quantity": 2 },
+			"B": { "type": "item", "code": "wool:cloth-wool-brown" },
+			"D": { "type": "item", "code": "wool:cloth-wool-brown", "quantity": 2 },
+			"A": { "type": "item", "code": "wool:twine-wool-darkbrown", "quantity": 2 },
+			"F": { "type": "item", "code": "game:flaxtwine", "quantity": 3 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbodyover-huntsmans-tunic" }
+	},
+	{
+		"ingredientPattern": "BNC,FPF,_A_",
+		"ingredients": {
+			"P": { "type": "item", "code": "wool:cloth-wool-gray" },
+			"A": { "type": "item", "code": "wool:cloth-wool-gray", "quantity": 2 },
+			"B": { "type": "item", "code": "wool:cloth-wool-brown" },
+			"C": { "type": "item", "code": "wool:cloth-wool-brown", "quantity": 2 },
+			"N": { "type": "item", "code": "game:flaxtwine", "quantity": 2 },
+			"F": { "type": "item", "code": "wool:twine-wool-black", "quantity": 3 }
+		},
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbodyover-hunter-coat" }
+	},
+	{
+		"name": "colt mantle",
+		"ingredientPattern": "DND,GYG,KSK",
+		"ingredients": {
+			"K": { "type": "item", "code": "wool:twine-wool-black" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"G": { "type": "item", "code": "wool:cloth-wool-darkgreen" },
+			"Y": { "type": "item", "code": "wool:cloth-wool-yellow" },
+			"N": { "type": "item", "code": "wool:twine-wool-green" },
+			"D": { "type": "item", "code": "wool:cloth-wool-darkblue" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-upperbodyover-cobalt-mantle" }
+	}
+]

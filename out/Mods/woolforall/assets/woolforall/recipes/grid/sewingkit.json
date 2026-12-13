@@ -1,0 +1,12 @@
+[
+	{
+		"ingredientPattern": "TTS,TT_",
+		"ingredients": {
+			"T": { "type": "item", "code": "wool:twine-wool-plain", "quantity": 2 },
+			"S": { "type": "item", "code": "game:stick" }
+		},
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:sewingkit" }
+	}
+]

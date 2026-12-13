@@ -1,0 +1,70 @@
+[
+	{
+		"ingredientPattern": "PGP,PSP,B_B",
+		"ingredients": {
+			"P": { "type": "item", "code": "wool:cloth-wool-plain" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"G": { "type": "item", "code": "wool:twine-wool-gray" },
+			"B": { "type": "item", "code": "wool:twine-wool-blue", "quantity": 2 }
+		},
+		"recipeGroup": 2,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-lowerbody-woolen-leggings" }
+	},
+	{
+		"ingredientPattern": "BCB,GSG,R_R",
+		"ingredients": {
+			"B": { "type": "item", "code": "wool:cloth-wool-brown" },
+			"G": { "type": "item", "code": "wool:cloth-wool-gray" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"R": { "type": "item", "code": "wool:twine-wool-red", "quantity": 2 },
+			"C": { "type": "item", "code": "wool:twine-wool-black", "quantity": 2 }
+		},
+		"recipeGroup": 5,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-lowerbody-warm-woolen-pants" }
+	},
+	{
+		"ingredientPattern": "BGB,DND,_S_",
+		"ingredients": {
+			"B": { "type": "item", "code": "wool:cloth-wool-black" },
+			"D": { "type": "item", "code": "wool:cloth-wool-darkgreen" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"N": { "type": "item", "code": "wool:twine-wool-plain" },
+			"G": { "type": "item", "code": "wool:twine-wool-green", "quantity": 3 }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-lowerbody-merchant-pants" }
+	},
+	{
+		"name": "nomad trousers",
+		"ingredientPattern": "KNK,GSG,TLT",
+		"ingredients": {
+			"K": { "type": "item", "code": "wool:cloth-wool-black" },
+			"N": { "type": "item", "code": "wool:twine-wool-gray" },
+			"G": { "type": "item", "code": "wool:cloth-wool-darkgreen" },
+			"L": { "type": "item", "code": "wool:cloth-wool-green" },
+			"T": { "type": "item", "code": "wool:twine-wool-yellow" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 3,
+		"output": { "type": "item", "code": "game:clothes-lowerbody-nomad-trousers" }
+	},
+	{
+		"ingredientPattern": "CSC,C_C",
+		"ingredients": {
+			"C": { "type": "item", "code": "wool:cloth-wool-plain" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-lowerbody-pastoral-pants" }
+	}
+]

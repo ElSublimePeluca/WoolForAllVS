@@ -1,0 +1,27 @@
+[
+	{
+		"ingredientPattern": "GBG,TST",
+		"ingredients": {
+			"G": { "type": "item", "code": "wool:cloth-wool-green" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 },
+			"T": { "type": "item", "code": "wool:twine-wool-green" },
+			"B": { "type": "item", "code": "wool:twine-wool-plain" }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-waist-merchant-belt" }
+	},
+	{
+		"ingredientPattern": "GTG,_S_",
+		"ingredients": {
+			"G": { "type": "item", "code": "wool:cloth-wool-darkgreen" },
+			"T": { "type": "item", "code": "wool:twine-wool-blue" },
+			"S": { "type": "item", "code": "game:sewingkit", "quantity": 2 }
+		},
+		"recipeGroup": 3,
+		"width": 3,
+		"height": 2,
+		"output": { "type": "item", "code": "game:clothes-waist-noble-sash" }
+	}
+]
