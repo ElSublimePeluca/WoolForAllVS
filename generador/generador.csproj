@@ -11,4 +11,14 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
 
+  <!-- Ubicación de Vintage Story, solo para los perfiles Client y Server de
+       Properties/launchSettings.json, que lanzan el juego con out/Mods como carpeta de mods
+       extra. Normalmente sale de la variable de entorno VINTAGE_STORY; si no está definida
+       (o apunta a una instalación que ya no existe) se prueban las rutas por defecto de cada
+       plataforma. El generador no usa nada del juego: compila y corre sin tenerlo instalado. -->
+  <PropertyGroup>
+    <VINTAGE_STORY Condition="!Exists('$(VINTAGE_STORY)/VintagestoryAPI.dll')">$(AppData)/Vintagestory</VINTAGE_STORY>
+    <VINTAGE_STORY Condition="!Exists('$(VINTAGE_STORY)/VintagestoryAPI.dll')">$(HOME)/.local/share/vintagestory</VINTAGE_STORY>
+  </PropertyGroup>
+
 </Project>

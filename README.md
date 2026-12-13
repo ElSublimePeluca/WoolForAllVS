@@ -75,6 +75,18 @@ Para probar sin instalar, el juego acepta carpetas de mods extra:
 Vintagestory --addModPath /ruta/a/WoolForAll/out/Mods
 ```
 
+### Desde la IDE
+
+Abriendo `WoolForAll.slnx` en Rider o Visual Studio aparecen tres perfiles de ejecución, definidos en [`generador/Properties/launchSettings.json`](generador/Properties/launchSettings.json):
+
+- **Generar** corre el generador.
+- **Client** abre el juego con `out/Mods` como carpeta de mods extra.
+- **Server** hace lo mismo con el servidor dedicado.
+
+`Client` y `Server` no regeneran nada: cargan lo que haya en `out/Mods`. Después de cambiar algo, primero va `Generar`.
+
+Los dos buscan el juego en la variable de entorno `VINTAGE_STORY` (la carpeta que contiene `Vintagestory.dll`) y, si no está definida, en las rutas por defecto: `%appdata%/Vintagestory` y `~/.local/share/vintagestory`.
+
 ## Licencia y créditos
 
 [GPL-3.0](LICENSE).
