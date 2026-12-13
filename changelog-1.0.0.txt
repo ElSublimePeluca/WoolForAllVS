@@ -2,26 +2,33 @@ Wool for All v1.0.0
 
 First release.
 
-Wool & More locks most of its clothing behind the Tailor class. This mod adds
-a second copy of those recipes that any class can craft, at a higher cost, the
+Many of Wool & More's recipes can only be crafted by the Tailor. This mod adds
+a version of those recipes that any class can craft, at a higher cost, the
 same way Tailoring for All does for the base game's clothes. Nothing in Wool &
 More is patched: the Tailor's recipes stay as they are, and stay cheaper.
 
 - 55 new grid recipes, generated from Wool & More 1.9.6.
 
-- Sewn clothes (40 recipes) take two sewing kits instead of one. Cloth, twine
-  and everything else are unchanged.
+- Recipes that use a sewing kit (40) take two kits instead of one. Cloth,
+  twine and everything else are unchanged.
 
-- Recipes without a sewing kit (14: sweaters, scarves, the warm saddle
+- Recipes without a sewing kit (14: sweaters, scarves, the warm woolen saddle
   blanket, the huntsmans tunic and hunter coat, the barber surgeon apron and
   hand wraps) take 50% more of each material, rounded up. Tools are not
   consumed and are left alone.
 
 - The sewing kit made from wool twine takes 8 twine instead of 4.
 
+- A Tailor is still charged the Tailor's price, even with a whole stack of
+  sewing kits in the grid.
+
 - Not copied: the knitted leggings and the windmill sails, because Wool &
   More already has a recipe for every class for those, cheaper than a copy
   would be; the wool cloth shortcut, which any class can already reach in two
   steps for the same cost; and the recipes exclusive to other classes.
 
-Requires Vintage Story 1.22.0+ and Wool & More 1.9.6+.
+Requires Vintage Story 1.22.0+ and Wool & More 1.9.6+. Tested on Vintage Story
+1.22.7.
+
+The recipes are modified copies of the ones in Wool & More, by Tels, Phiwa and
+contributors, used under the GPL v3. This mod is GPL v3 as well.

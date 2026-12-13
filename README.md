@@ -91,6 +91,6 @@ Los dos buscan el juego en la variable de entorno `VINTAGE_STORY` (la carpeta qu
 
 [GPL-3.0](LICENSE).
 
-Las recetas son copias modificadas de las de [Wool & More](https://gitlab.com/codesmiths/vs_wool), de Tels y Phiwa, que se distribuye bajo la GPL v3; por eso este mod lleva la misma licencia. No incluye nada más de Wool: ni modelos, ni texturas, ni código.
+Las recetas son copias modificadas de las de [Wool & More](https://gitlab.com/codesmiths/vs_wool), de Tels, Phiwa y sus colaboradores, que se distribuye bajo la GPL v3; por eso este mod lleva la misma licencia. No incluye nada más de Wool: ni modelos, ni texturas, ni código.
 
 La idea es la de [Tailoring for All](https://mods.vintagestory.at/tailoringforall), de BluntTongs, y su [fork](https://mods.vintagestory.at/tailoringforallforked) de Rhell_PFG, que hacen lo mismo con las recetas del juego base. Los dos mods se complementan: uno abre las prendas de lino y el otro las de lana.

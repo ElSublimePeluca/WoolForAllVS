@@ -54,11 +54,12 @@ Los datos para el resto del formulario están al final, después de la segunda l
 <li>Vintage Story 1.22.0 or newer.</li>
 <li><a href="https://mods.vintagestory.at/wool">Wool &amp; More</a> 1.9.6 or newer.</li>
 </ul>
+<p>Tested on Vintage Story 1.22.7 with Wool &amp; More 1.9.6.</p>
 <p>Server and clients both need it, like any content mod. If your world has <em>Class exclusive recipes</em> turned off you do not need this mod: the game already drops the class requirement from every recipe.</p>
 <p>It pairs well with Tailoring for All, which covers the linen clothes of the base game. Neither mod needs the other.</p>
 
 <h2>Source, licence and credits</h2>
-<p>GPL-3.0. The recipes are modified copies of the ones in Wool &amp; More by Tels &amp; Phiwa, which is licensed under the GPL v3. They are not written by hand: a small generator reads Wool &amp; More's recipes and writes the copies, so the mod can follow Wool &amp; More's updates. Its source is on <a href="https://github.com/ElSublimePeluca/WoolForAllVS">GitHub</a>, which is also where to report problems.</p>
+<p>GPL-3.0. The recipes are modified copies of the ones in Wool &amp; More by Tels, Phiwa and contributors, which is licensed under the GPL v3. They are not written by hand: a small generator reads Wool &amp; More's recipes and writes the copies, so the mod can follow Wool &amp; More's updates. Its source is on <a href="https://github.com/ElSublimePeluca/WoolForAllVS">GitHub</a>, which is also where to report problems.</p>
 <p>The idea comes from <a href="https://mods.vintagestory.at/tailoringforall">Tailoring for All</a> by BluntTongs and its <a href="https://mods.vintagestory.at/tailoringforallforked">fork</a> by Rhell_PFG.</p>
 ================================================================================
 DATOS PARA EL RESTO DEL FORMULARIO (no van en la descripción)
@@ -95,5 +96,17 @@ PARA REVISAR ANTES DE PUBLICAR
   2. "Requires Clothier trait" es el texto del manual en inglés (gridrecipe-requirestrait
      con traitname-clothier, juego 1.22.7). Si una versión nueva lo cambia, se actualiza acá.
 
-  3. El enlace a referencia.tsv apunta a la rama main del repo de GitHub: funciona recién
-     cuando el repo esté publicado con ese nombre.
+  3. Dependencia: el formulario no tiene un campo para eso. Wool & More figura en la
+     sección "Requirements" del texto, con enlace, y en el modinfo.json del zip
+     ("wool": "1.9.6"), que es lo que hace que el juego no cargue el mod sin Wool.
+
+PASOS EN EL SITIO
+
+  1. mods.vintagestory.at, con tu sesión: "Submit a mod".
+  2. Completar los campos de arriba, pegar la descripción con el botón "<>" y guardar
+     en Draft.
+  3. En la página del mod, "Add release": subir out/woolforall_1.0.0.zip (el mismo archivo
+     que está adjunto al release v1.0.0 de GitHub), marcar las versiones y pegar el
+     changelog. El sitio saca el Mod Id y la versión del zip. Ojo: el archivo de un
+     release no se puede cambiar después de guardarlo.
+  4. Mirar la vista previa y pasar el Status a Published.
